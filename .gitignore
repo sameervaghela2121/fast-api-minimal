@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.jsonl
+
+# Virtual environments
+.venv
+
+# Environment variables - exclude all actual env files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Misc
+*.ipynb
+
+# Reports
+evals/reports/

@@ -1,0 +1,1416 @@
+[
+    {
+        "label": "runpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "runpy",
+        "description": "runpy",
+        "detail": "runpy",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "importPath": "app.routes.servco_routes",
+        "description": "app.routes.servco_routes",
+        "isExtraImport": true,
+        "detail": "app.routes.servco_routes",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "isExtraImport": true,
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "isExtraImport": true,
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "bind_context",
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "isExtraImport": true,
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "clear_context",
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "isExtraImport": true,
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "isExtraImport": true,
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "isExtraImport": true,
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "DuckDuckGoSearchResults",
+        "importPath": "langchain_community.tools",
+        "description": "langchain_community.tools",
+        "isExtraImport": true,
+        "detail": "langchain_community.tools",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncGenerator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "quote_plus",
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "isExtraImport": true,
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "sync_to_async",
+        "importPath": "asgiref.sync",
+        "description": "asgiref.sync",
+        "isExtraImport": true,
+        "detail": "asgiref.sync",
+        "documentation": {}
+    },
+    {
+        "label": "BaseMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "ToolMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "convert_to_openai_messages",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "BaseMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "CallbackHandler",
+        "importPath": "langfuse.langchain",
+        "description": "langfuse.langchain",
+        "isExtraImport": true,
+        "detail": "langfuse.langchain",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncPostgresSaver",
+        "importPath": "langgraph.checkpoint.postgres.aio",
+        "description": "langgraph.checkpoint.postgres.aio",
+        "isExtraImport": true,
+        "detail": "langgraph.checkpoint.postgres.aio",
+        "documentation": {}
+    },
+    {
+        "label": "END",
+        "importPath": "langgraph.graph",
+        "description": "langgraph.graph",
+        "isExtraImport": true,
+        "detail": "langgraph.graph",
+        "documentation": {}
+    },
+    {
+        "label": "StateGraph",
+        "importPath": "langgraph.graph",
+        "description": "langgraph.graph",
+        "isExtraImport": true,
+        "detail": "langgraph.graph",
+        "documentation": {}
+    },
+    {
+        "label": "Command",
+        "importPath": "langgraph.graph.state",
+        "description": "langgraph.graph.state",
+        "isExtraImport": true,
+        "detail": "langgraph.graph.state",
+        "documentation": {}
+    },
+    {
+        "label": "CompiledStateGraph",
+        "importPath": "langgraph.graph.state",
+        "description": "langgraph.graph.state",
+        "isExtraImport": true,
+        "detail": "langgraph.graph.state",
+        "documentation": {}
+    },
+    {
+        "label": "RunnableConfig",
+        "importPath": "langgraph.types",
+        "description": "langgraph.types",
+        "isExtraImport": true,
+        "detail": "langgraph.types",
+        "documentation": {}
+    },
+    {
+        "label": "StateSnapshot",
+        "importPath": "langgraph.types",
+        "description": "langgraph.types",
+        "isExtraImport": true,
+        "detail": "langgraph.types",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncMemory",
+        "importPath": "mem0",
+        "description": "mem0",
+        "isExtraImport": true,
+        "detail": "mem0",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncConnectionPool",
+        "importPath": "psycopg_pool",
+        "description": "psycopg_pool",
+        "isExtraImport": true,
+        "detail": "psycopg_pool",
+        "documentation": {}
+    },
+    {
+        "label": "Environment",
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "isExtraImport": true,
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "isExtraImport": true,
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "isExtraImport": true,
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "Environment",
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "isExtraImport": true,
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "isExtraImport": true,
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "isExtraImport": true,
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "Environment",
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "isExtraImport": true,
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "isExtraImport": true,
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "isExtraImport": true,
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "tools",
+        "importPath": "app.core.langgraph.tools",
+        "description": "app.core.langgraph.tools",
+        "isExtraImport": true,
+        "detail": "app.core.langgraph.tools",
+        "documentation": {}
+    },
+    {
+        "label": "load_system_prompt",
+        "importPath": "app.core.prompts",
+        "description": "app.core.prompts",
+        "isExtraImport": true,
+        "detail": "app.core.prompts",
+        "documentation": {}
+    },
+    {
+        "label": "GraphState",
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "isExtraImport": true,
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "Message",
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "isExtraImport": true,
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "llm_service",
+        "importPath": "app.services.llm",
+        "description": "app.services.llm",
+        "isExtraImport": true,
+        "detail": "app.services.llm",
+        "documentation": {}
+    },
+    {
+        "label": "dump_messages",
+        "importPath": "app.utils",
+        "description": "app.utils",
+        "isExtraImport": true,
+        "detail": "app.utils",
+        "documentation": {}
+    },
+    {
+        "label": "prepare_messages",
+        "importPath": "app.utils",
+        "description": "app.utils",
+        "isExtraImport": true,
+        "detail": "app.utils",
+        "documentation": {}
+    },
+    {
+        "label": "process_llm_response",
+        "importPath": "app.utils",
+        "description": "app.utils",
+        "isExtraImport": true,
+        "detail": "app.utils",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "field_validator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseSettings",
+        "importPath": "pydantic_settings",
+        "description": "pydantic_settings",
+        "isExtraImport": true,
+        "detail": "pydantic_settings",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "Limiter",
+        "importPath": "slowapi",
+        "description": "slowapi",
+        "isExtraImport": true,
+        "detail": "slowapi",
+        "documentation": {}
+    },
+    {
+        "label": "_rate_limit_exceeded_handler",
+        "importPath": "slowapi",
+        "description": "slowapi",
+        "isExtraImport": true,
+        "detail": "slowapi",
+        "documentation": {}
+    },
+    {
+        "label": "get_remote_address",
+        "importPath": "slowapi.util",
+        "description": "slowapi.util",
+        "isExtraImport": true,
+        "detail": "slowapi.util",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "ContextVar",
+        "importPath": "contextvars",
+        "description": "contextvars",
+        "isExtraImport": true,
+        "detail": "contextvars",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "structlog",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "structlog",
+        "description": "structlog",
+        "detail": "structlog",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "JWTError",
+        "importPath": "jose",
+        "description": "jose",
+        "isExtraImport": true,
+        "detail": "jose",
+        "documentation": {}
+    },
+    {
+        "label": "jwt",
+        "importPath": "jose",
+        "description": "jose",
+        "isExtraImport": true,
+        "detail": "jose",
+        "documentation": {}
+    },
+    {
+        "label": "BaseHTTPMiddleware",
+        "importPath": "starlette.middleware.base",
+        "description": "starlette.middleware.base",
+        "isExtraImport": true,
+        "detail": "starlette.middleware.base",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "starlette.responses",
+        "description": "starlette.responses",
+        "isExtraImport": true,
+        "detail": "starlette.responses",
+        "documentation": {}
+    },
+    {
+        "label": "BaseChatModel",
+        "importPath": "langchain_core.language_models.chat_models",
+        "description": "langchain_core.language_models.chat_models",
+        "isExtraImport": true,
+        "detail": "langchain_core.language_models.chat_models",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOpenAI",
+        "importPath": "langchain_openai",
+        "description": "langchain_openai",
+        "isExtraImport": true,
+        "detail": "langchain_openai",
+        "documentation": {}
+    },
+    {
+        "label": "APIError",
+        "importPath": "openai",
+        "description": "openai",
+        "isExtraImport": true,
+        "detail": "openai",
+        "documentation": {}
+    },
+    {
+        "label": "APITimeoutError",
+        "importPath": "openai",
+        "description": "openai",
+        "isExtraImport": true,
+        "detail": "openai",
+        "documentation": {}
+    },
+    {
+        "label": "OpenAIError",
+        "importPath": "openai",
+        "description": "openai",
+        "isExtraImport": true,
+        "detail": "openai",
+        "documentation": {}
+    },
+    {
+        "label": "RateLimitError",
+        "importPath": "openai",
+        "description": "openai",
+        "isExtraImport": true,
+        "detail": "openai",
+        "documentation": {}
+    },
+    {
+        "label": "before_sleep_log",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "retry",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "retry_if_exception_type",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "stop_after_attempt",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "wait_exponential",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "html",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "html",
+        "description": "html",
+        "detail": "html",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "asynccontextmanager",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "RequestValidationError",
+        "importPath": "fastapi.exceptions",
+        "description": "fastapi.exceptions",
+        "isExtraImport": true,
+        "detail": "fastapi.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "JSONResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "RateLimitExceeded",
+        "importPath": "slowapi.errors",
+        "description": "slowapi.errors",
+        "isExtraImport": true,
+        "detail": "slowapi.errors",
+        "documentation": {}
+    },
+    {
+        "label": "api_router",
+        "importPath": "app.api.v1.api",
+        "description": "app.api.v1.api",
+        "isExtraImport": true,
+        "detail": "app.api.v1.api",
+        "documentation": {}
+    },
+    {
+        "label": "limiter",
+        "importPath": "app.core.limiter",
+        "description": "app.core.limiter",
+        "isExtraImport": true,
+        "detail": "app.core.limiter",
+        "documentation": {}
+    },
+    {
+        "label": "LoggingContextMiddleware",
+        "importPath": "app.core.middleware",
+        "description": "app.core.middleware",
+        "isExtraImport": true,
+        "detail": "app.core.middleware",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"langgraph-fastapi-template\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"langgraph-fastapi-template\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"langgraph-fastapi-template\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"langgraph-fastapi-template\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"langgraph-fastapi-template\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"../lib/python3.13/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "api_router",
+        "kind": 5,
+        "importPath": "app.api.v1.api",
+        "description": "app.api.v1.api",
+        "peekOfCode": "api_router = APIRouter()\n# Include routers with placeholder structure for future expansion\napi_router.include_router(servco_router, prefix=\"/servco\", tags=[\"servco\"])\n@api_router.get(\"/health\")\nasync def health_check():\n    \"\"\"Health check endpoint.\n    Returns:\n        dict: Health status information.\n    \"\"\"\n    logger.info(\"health_check_called\")",
+        "detail": "app.api.v1.api",
+        "documentation": {}
+    },
+    {
+        "label": "duckduckgo_search_tool",
+        "kind": 5,
+        "importPath": "app.core.langgraph.tools.duckduckgo_search",
+        "description": "app.core.langgraph.tools.duckduckgo_search",
+        "peekOfCode": "duckduckgo_search_tool = DuckDuckGoSearchResults(num_results=10, handle_tool_error=True)",
+        "detail": "app.core.langgraph.tools.duckduckgo_search",
+        "documentation": {}
+    },
+    {
+        "label": "LangGraphAgent",
+        "kind": 6,
+        "importPath": "app.core.langgraph.graph",
+        "description": "app.core.langgraph.graph",
+        "peekOfCode": "class LangGraphAgent:\n    \"\"\"Manages the LangGraph Agent/workflow and interactions with the LLM.\n    This class handles the creation and management of the LangGraph workflow,\n    including LLM interactions, database connections, and response processing.\n    \"\"\"\n    def __init__(self):\n        \"\"\"Initialize the LangGraph Agent with necessary components.\"\"\"\n        # Use the LLM service with tools bound\n        self.llm_service = llm_service\n        self.llm_service.bind_tools(tools)",
+        "detail": "app.core.langgraph.graph",
+        "documentation": {}
+    },
+    {
+        "label": "Environment",
+        "kind": 6,
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "peekOfCode": "class Environment(str, Enum):\n    \"\"\"Application environment types.\n    Defines the possible environments the application can run in:\n    development, staging, production, and test.\n    \"\"\"\n    DEVELOPMENT = \"development\"\n    STAGING = \"staging\"\n    PRODUCTION = \"production\"\n    TEST = \"test\"\n# Determine environment",
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "Settings",
+        "kind": 6,
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "peekOfCode": "class Settings(BaseSettings):\n    \"\"\"Application settings.\"\"\"\n    # Application\n    PROJECT_NAME: str = Field(default=\"FastAPI LangGraph Template\")\n    VERSION: str = Field(default=\"1.0.0\")\n    DESCRIPTION: str = Field(default=\"A production-ready FastAPI template with LangGraph and Langfuse integration\")\n    ENVIRONMENT: Environment = Field(default_factory=get_environment)\n    DEBUG: bool = Field(default=os.getenv(\"DEBUG\", \"false\").lower() in (\"true\", \"1\", \"t\", \"yes\"))\n    # API\n    API_V1_STR: str = Field(default=\"/api/v1\")",
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "get_environment",
+        "kind": 2,
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "peekOfCode": "def get_environment() -> Environment:\n    \"\"\"Get the current environment.\n    Returns:\n        Environment: The current environment (development, staging, production, or test)\n    \"\"\"\n    env = os.getenv(\"APP_ENV\", \"development\").lower()\n    try:\n        return Environment(env)\n    except ValueError:\n        return Environment.DEVELOPMENT",
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "load_env_file",
+        "kind": 2,
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "peekOfCode": "def load_env_file():\n    \"\"\"Load environment-specific .env file.\"\"\"\n    env = get_environment()\n    print(f\"Loading environment: {env}\")\n    base_dir = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))\n    # Define env files in priority order\n    env_files = [\n        os.path.join(base_dir, f\".env.{env.value}.local\"),\n        os.path.join(base_dir, f\".env.{env.value}\"),\n        os.path.join(base_dir, \".env.local\"),",
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "ENV_FILE",
+        "kind": 5,
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "peekOfCode": "ENV_FILE = load_env_file()\nclass Settings(BaseSettings):\n    \"\"\"Application settings.\"\"\"\n    # Application\n    PROJECT_NAME: str = Field(default=\"FastAPI LangGraph Template\")\n    VERSION: str = Field(default=\"1.0.0\")\n    DESCRIPTION: str = Field(default=\"A production-ready FastAPI template with LangGraph and Langfuse integration\")\n    ENVIRONMENT: Environment = Field(default_factory=get_environment)\n    DEBUG: bool = Field(default=os.getenv(\"DEBUG\", \"false\").lower() in (\"true\", \"1\", \"t\", \"yes\"))\n    # API",
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "kind": 5,
+        "importPath": "app.core.config",
+        "description": "app.core.config",
+        "peekOfCode": "settings = Settings()",
+        "detail": "app.core.config",
+        "documentation": {}
+    },
+    {
+        "label": "limiter",
+        "kind": 5,
+        "importPath": "app.core.limiter",
+        "description": "app.core.limiter",
+        "peekOfCode": "limiter = Limiter(key_func=get_remote_address, default_limits=settings.RATE_LIMIT_DEFAULT)",
+        "detail": "app.core.limiter",
+        "documentation": {}
+    },
+    {
+        "label": "JsonlFileHandler",
+        "kind": 6,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "class JsonlFileHandler(logging.Handler):\n    \"\"\"Custom handler for writing JSONL logs to daily files.\"\"\"\n    def __init__(self, file_path: Path):\n        \"\"\"Initialize the JSONL file handler.\n        Args:\n            file_path: Path to the log file where entries will be written.\n        \"\"\"\n        super().__init__()\n        self.file_path = file_path\n    def emit(self, record: logging.LogRecord) -> None:",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "bind_context",
+        "kind": 2,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "def bind_context(**kwargs: Any) -> None:\n    \"\"\"Bind context variables to the current request.\n    Args:\n        **kwargs: Key-value pairs to bind to the logging context\n    \"\"\"\n    current = _request_context.get()\n    _request_context.set({**current, **kwargs})\ndef clear_context() -> None:\n    \"\"\"Clear all context variables for the current request.\"\"\"\n    _request_context.set({})",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "clear_context",
+        "kind": 2,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "def clear_context() -> None:\n    \"\"\"Clear all context variables for the current request.\"\"\"\n    _request_context.set({})\ndef get_context() -> Dict[str, Any]:\n    \"\"\"Get the current logging context.\n    Returns:\n        Dict[str, Any]: Current context dictionary\n    \"\"\"\n    return _request_context.get()\ndef add_context_to_event_dict(logger: Any, method_name: str, event_dict: Dict[str, Any]) -> Dict[str, Any]:",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "get_context",
+        "kind": 2,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "def get_context() -> Dict[str, Any]:\n    \"\"\"Get the current logging context.\n    Returns:\n        Dict[str, Any]: Current context dictionary\n    \"\"\"\n    return _request_context.get()\ndef add_context_to_event_dict(logger: Any, method_name: str, event_dict: Dict[str, Any]) -> Dict[str, Any]:\n    \"\"\"Add context variables to the event dictionary.\n    This processor adds any bound context variables to each log event.\n    Args:",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "add_context_to_event_dict",
+        "kind": 2,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "def add_context_to_event_dict(logger: Any, method_name: str, event_dict: Dict[str, Any]) -> Dict[str, Any]:\n    \"\"\"Add context variables to the event dictionary.\n    This processor adds any bound context variables to each log event.\n    Args:\n        logger: The logger instance\n        method_name: The name of the logging method\n        event_dict: The event dictionary to modify\n    Returns:\n        Dict[str, Any]: Modified event dictionary with context variables\n    \"\"\"",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "get_log_file_path",
+        "kind": 2,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "def get_log_file_path() -> Path:\n    \"\"\"Get the current log file path based on date and environment.\n    Returns:\n        Path: The path to the log file\n    \"\"\"\n    env_prefix = settings.ENVIRONMENT.value\n    return settings.LOG_DIR / f\"{env_prefix}-{datetime.now().strftime('%Y-%m-%d')}.jsonl\"\nclass JsonlFileHandler(logging.Handler):\n    \"\"\"Custom handler for writing JSONL logs to daily files.\"\"\"\n    def __init__(self, file_path: Path):",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "get_structlog_processors",
+        "kind": 2,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "def get_structlog_processors(include_file_info: bool = True) -> List[Any]:\n    \"\"\"Get the structlog processors based on configuration.\n    Args:\n        include_file_info: Whether to include file information in the logs\n    Returns:\n        List[Any]: List of structlog processors\n    \"\"\"\n    # Set up processors that are common to both outputs\n    processors = [\n        structlog.stdlib.filter_by_level,",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "kind": 2,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "def setup_logging() -> None:\n    \"\"\"Configure structlog with different formatters based on environment.\n    In development: pretty console output\n    In staging/production: structured JSON logs\n    \"\"\"\n    # Determine log level based on DEBUG setting\n    log_level = logging.DEBUG if settings.DEBUG else logging.INFO\n    # Create file handler for JSON logs\n    file_handler = JsonlFileHandler(get_log_file_path())\n    file_handler.setLevel(log_level)",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "logger = structlog.get_logger()\nlog_level_name = \"DEBUG\" if settings.DEBUG else \"INFO\"\nlogger.info(\n    \"logging_initialized\",\n    environment=settings.ENVIRONMENT.value,\n    log_level=log_level_name,\n    log_format=settings.LOG_FORMAT,\n    debug=settings.DEBUG,\n)",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "log_level_name",
+        "kind": 5,
+        "importPath": "app.core.logging",
+        "description": "app.core.logging",
+        "peekOfCode": "log_level_name = \"DEBUG\" if settings.DEBUG else \"INFO\"\nlogger.info(\n    \"logging_initialized\",\n    environment=settings.ENVIRONMENT.value,\n    log_level=log_level_name,\n    log_format=settings.LOG_FORMAT,\n    debug=settings.DEBUG,\n)",
+        "detail": "app.core.logging",
+        "documentation": {}
+    },
+    {
+        "label": "LoggingContextMiddleware",
+        "kind": 6,
+        "importPath": "app.core.middleware",
+        "description": "app.core.middleware",
+        "peekOfCode": "class LoggingContextMiddleware(BaseHTTPMiddleware):\n    \"\"\"Middleware for adding user_id and session_id to logging context.\"\"\"\n    async def dispatch(self, request: Request, call_next: Callable) -> Response:\n        \"\"\"Extract user_id and session_id from authenticated requests and add to logging context.\n        Args:\n            request: The incoming request\n            call_next: The next middleware or route handler\n        Returns:\n            Response: The response from the application\n        \"\"\"",
+        "detail": "app.core.middleware",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "app.routes.servco_routes",
+        "description": "app.routes.servco_routes",
+        "peekOfCode": "router = APIRouter()\n# TODO: Add Servco endpoints here when needed\n# Examples:\n# - GET /status\n# - POST /process\n# - GET /info\n# - POST /configure",
+        "detail": "app.routes.servco_routes",
+        "documentation": {}
+    },
+    {
+        "label": "LLMRegistry",
+        "kind": 6,
+        "importPath": "app.services.llm",
+        "description": "app.services.llm",
+        "peekOfCode": "class LLMRegistry:\n    \"\"\"Registry of available LLM models with pre-initialized instances.\n    This class maintains a list of LLM configurations and provides\n    methods to retrieve them by name with optional argument overrides.\n    \"\"\"\n    # Class-level variable containing all available LLM models\n    LLMS: List[Dict[str, Any]] = [\n        {\n            \"name\": \"gpt-5-mini\",\n            \"llm\": ChatOpenAI(",
+        "detail": "app.services.llm",
+        "documentation": {}
+    },
+    {
+        "label": "LLMService",
+        "kind": 6,
+        "importPath": "app.services.llm",
+        "description": "app.services.llm",
+        "peekOfCode": "class LLMService:\n    \"\"\"Service for managing LLM calls with retries and circular fallback.\n    This service handles all LLM interactions with automatic retry logic,\n    rate limit handling, and circular fallback through all available models.\n    \"\"\"\n    def __init__(self):\n        \"\"\"Initialize the LLM service.\"\"\"\n        self._llm: Optional[BaseChatModel] = None\n        self._current_model_index: int = 0\n        # Find index of default model in registry",
+        "detail": "app.services.llm",
+        "documentation": {}
+    },
+    {
+        "label": "llm_service",
+        "kind": 5,
+        "importPath": "app.services.llm",
+        "description": "app.services.llm",
+        "peekOfCode": "llm_service = LLMService()",
+        "detail": "app.services.llm",
+        "documentation": {}
+    },
+    {
+        "label": "BaseAppException",
+        "kind": 6,
+        "importPath": "app.shared.exceptions",
+        "description": "app.shared.exceptions",
+        "peekOfCode": "class BaseAppException(Exception):\n    \"\"\"Base exception class for application-specific errors.\"\"\"\n    def __init__(self, message: str = \"An error occurred\"):\n        self.message = message\n        super().__init__(self.message)\nclass ValidationException(BaseAppException):\n    \"\"\"Exception raised for validation errors.\"\"\"\n    pass\nclass NotFoundError(BaseAppException):\n    \"\"\"Exception raised when a resource is not found.\"\"\"",
+        "detail": "app.shared.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationException",
+        "kind": 6,
+        "importPath": "app.shared.exceptions",
+        "description": "app.shared.exceptions",
+        "peekOfCode": "class ValidationException(BaseAppException):\n    \"\"\"Exception raised for validation errors.\"\"\"\n    pass\nclass NotFoundError(BaseAppException):\n    \"\"\"Exception raised when a resource is not found.\"\"\"\n    pass\nclass ConflictError(BaseAppException):\n    \"\"\"Exception raised when there's a conflict with existing data.\"\"\"\n    pass\nclass AuthenticationException(BaseAppException):",
+        "detail": "app.shared.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "NotFoundError",
+        "kind": 6,
+        "importPath": "app.shared.exceptions",
+        "description": "app.shared.exceptions",
+        "peekOfCode": "class NotFoundError(BaseAppException):\n    \"\"\"Exception raised when a resource is not found.\"\"\"\n    pass\nclass ConflictError(BaseAppException):\n    \"\"\"Exception raised when there's a conflict with existing data.\"\"\"\n    pass\nclass AuthenticationException(BaseAppException):\n    \"\"\"Exception raised for authentication failures.\"\"\"\n    pass\nclass AuthorizationException(BaseAppException):",
+        "detail": "app.shared.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "ConflictError",
+        "kind": 6,
+        "importPath": "app.shared.exceptions",
+        "description": "app.shared.exceptions",
+        "peekOfCode": "class ConflictError(BaseAppException):\n    \"\"\"Exception raised when there's a conflict with existing data.\"\"\"\n    pass\nclass AuthenticationException(BaseAppException):\n    \"\"\"Exception raised for authentication failures.\"\"\"\n    pass\nclass AuthorizationException(BaseAppException):\n    \"\"\"Exception raised for authorization failures.\"\"\"\n    pass",
+        "detail": "app.shared.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "AuthenticationException",
+        "kind": 6,
+        "importPath": "app.shared.exceptions",
+        "description": "app.shared.exceptions",
+        "peekOfCode": "class AuthenticationException(BaseAppException):\n    \"\"\"Exception raised for authentication failures.\"\"\"\n    pass\nclass AuthorizationException(BaseAppException):\n    \"\"\"Exception raised for authorization failures.\"\"\"\n    pass",
+        "detail": "app.shared.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "AuthorizationException",
+        "kind": 6,
+        "importPath": "app.shared.exceptions",
+        "description": "app.shared.exceptions",
+        "peekOfCode": "class AuthorizationException(BaseAppException):\n    \"\"\"Exception raised for authorization failures.\"\"\"\n    pass",
+        "detail": "app.shared.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "sanitize_string",
+        "kind": 2,
+        "importPath": "app.utils.sanitization",
+        "description": "app.utils.sanitization",
+        "peekOfCode": "def sanitize_string(value: str) -> str:\n    \"\"\"Sanitize a string to prevent XSS and other injection attacks.\n    Args:\n        value: The string to sanitize\n    Returns:\n        str: The sanitized string\n    \"\"\"\n    # Convert to string if not already\n    if not isinstance(value, str):\n        value = str(value)",
+        "detail": "app.utils.sanitization",
+        "documentation": {}
+    },
+    {
+        "label": "sanitize_email",
+        "kind": 2,
+        "importPath": "app.utils.sanitization",
+        "description": "app.utils.sanitization",
+        "peekOfCode": "def sanitize_email(email: str) -> str:\n    \"\"\"Sanitize an email address.\n    Args:\n        email: The email address to sanitize\n    Returns:\n        str: The sanitized email address\n    \"\"\"\n    # Basic sanitization\n    email = sanitize_string(email)\n    # Ensure email format (simple check)",
+        "detail": "app.utils.sanitization",
+        "documentation": {}
+    },
+    {
+        "label": "sanitize_dict",
+        "kind": 2,
+        "importPath": "app.utils.sanitization",
+        "description": "app.utils.sanitization",
+        "peekOfCode": "def sanitize_dict(data: Dict[str, Any]) -> Dict[str, Any]:\n    \"\"\"Recursively sanitize all string values in a dictionary.\n    Args:\n        data: The dictionary to sanitize\n    Returns:\n        Dict[str, Any]: The sanitized dictionary\n    \"\"\"\n    sanitized = {}\n    for key, value in data.items():\n        if isinstance(value, str):",
+        "detail": "app.utils.sanitization",
+        "documentation": {}
+    },
+    {
+        "label": "sanitize_list",
+        "kind": 2,
+        "importPath": "app.utils.sanitization",
+        "description": "app.utils.sanitization",
+        "peekOfCode": "def sanitize_list(data: List[Any]) -> List[Any]:\n    \"\"\"Recursively sanitize all string values in a list.\n    Args:\n        data: The list to sanitize\n    Returns:\n        List[Any]: The sanitized list\n    \"\"\"\n    sanitized = []\n    for item in data:\n        if isinstance(item, str):",
+        "detail": "app.utils.sanitization",
+        "documentation": {}
+    },
+    {
+        "label": "validate_password_strength",
+        "kind": 2,
+        "importPath": "app.utils.sanitization",
+        "description": "app.utils.sanitization",
+        "peekOfCode": "def validate_password_strength(password: str) -> bool:\n    \"\"\"Validate password strength.\n    Args:\n        password: The password to validate\n    Returns:\n        bool: Whether the password is strong enough\n    Raises:\n        ValueError: If the password is not strong enough with reason\n    \"\"\"\n    if len(password) < 8:",
+        "detail": "app.utils.sanitization",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "app = FastAPI(\n    title=settings.PROJECT_NAME,\n    version=settings.VERSION,\n    description=settings.DESCRIPTION,\n    openapi_url=f\"{settings.API_V1_STR}/openapi.json\",\n    lifespan=lifespan,\n)\n# Add logging context middleware (must be added before other middleware to capture context)\napp.add_middleware(LoggingContextMiddleware)\n# Set up rate limiter exception handler",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "app.state.limiter",
+        "kind": 5,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "app.state.limiter = limiter\napp.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)\n# Add validation exception handler\n@app.exception_handler(RequestValidationError)\nasync def validation_exception_handler(request: Request, exc: RequestValidationError):\n    \"\"\"Handle validation errors from request data.\n    Args:\n        request: The request that caused the validation error\n        exc: The validation error\n    Returns:",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "load_environment",
+        "kind": 2,
+        "importPath": "run",
+        "description": "run",
+        "peekOfCode": "def load_environment():\n    \"\"\"Load environment based on APP_ENV variable.\"\"\"\n    # Get environment from APP_ENV or default to development\n    app_env = os.getenv(\"APP_ENV\", \"development\")\n    print(f\"🌍 Environment: {app_env}\")\n    # Load main .env file first (contains APP_ENV)\n    main_env_file = project_root / \".env\"\n    if main_env_file.exists():\n        from dotenv import load_dotenv\n        load_dotenv(main_env_file)",
+        "detail": "run",
+        "documentation": {}
+    },
+    {
+        "label": "get_server_config",
+        "kind": 2,
+        "importPath": "run",
+        "description": "run",
+        "peekOfCode": "def get_server_config(app_env: str):\n    \"\"\"Get server configuration based on environment.\"\"\"\n    configs = {\n        \"development\": {\n            \"host\": \"0.0.0.0\",\n            \"port\": 3000,\n            \"reload\": True,\n            \"log_level\": \"debug\",\n        },\n        \"staging\": {",
+        "detail": "run",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "run",
+        "description": "run",
+        "peekOfCode": "def main():\n    \"\"\"Run the server based on environment.\"\"\"\n    print(\"🚀 Starting FastAPI server...\")\n    # Load environment configuration\n    app_env = load_environment()\n    # Import uvicorn after setting environment\n    try:\n        import uvicorn\n    except ImportError:\n        print(\"❌ uvicorn not installed. Run: pip install -r requirements.txt\")",
+        "detail": "run",
+        "documentation": {}
+    },
+    {
+        "label": "project_root",
+        "kind": 5,
+        "importPath": "run",
+        "description": "run",
+        "peekOfCode": "project_root = Path(__file__).parent\nsys.path.insert(0, str(project_root))\ndef load_environment():\n    \"\"\"Load environment based on APP_ENV variable.\"\"\"\n    # Get environment from APP_ENV or default to development\n    app_env = os.getenv(\"APP_ENV\", \"development\")\n    print(f\"🌍 Environment: {app_env}\")\n    # Load main .env file first (contains APP_ENV)\n    main_env_file = project_root / \".env\"\n    if main_env_file.exists():",
+        "detail": "run",
+        "documentation": {}
+    }
+]
