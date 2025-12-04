@@ -1,6 +1,6 @@
-# FastAPI LangGraph Template
+# Servco FastAPI Template
 
-A minimal, production-ready FastAPI template with LangGraph integration. Built with modern Python practices and modular architecture for scalable AI applications.
+A minimal, production-ready FastAPI template built with modern Python practices and modular architecture for scalable web applications.
 
 ## 🌟 Features
 
@@ -11,14 +11,6 @@ A minimal, production-ready FastAPI template with LangGraph integration. Built w
   - Environment-based configuration system
   - Comprehensive structured logging with request context
   - Rate limiting with configurable rules per endpoint
-
-- **AI & LLM Integration**
-
-  - LangGraph integration for AI agent workflows
-  - Langfuse for LLM observability and monitoring
-  - Multiple LLM model support (GPT-4o, GPT-5 variants)
-  - Streaming responses for real-time interactions
-  - Automatic retry logic with exponential backoff
 
 - **Developer Experience**
   - Single command deployment for all environments
@@ -69,12 +61,8 @@ A minimal, production-ready FastAPI template with LangGraph integration. Built w
    # Set your environment
    APP_ENV=development
 
-   # Required API Keys
+   # Optional: API Keys for future features
    OPENAI_API_KEY=your-openai-api-key-here
-
-   # Optional: Langfuse for monitoring
-   LANGFUSE_PUBLIC_KEY=your-langfuse-public-key
-   LANGFUSE_SECRET_KEY=your-langfuse-secret-key
    ```
 
 3. **Create environment-specific configuration:**
@@ -86,10 +74,6 @@ A minimal, production-ready FastAPI template with LangGraph integration. Built w
    # For production
    cp .env.production.example .env.production
    ```
-
-4. **Customize environment files as needed:**
-   - Edit `.env.development` for local development settings
-   - Edit `.env.production` for production deployment
 
 ### Running the Application
 
@@ -107,10 +91,10 @@ The application will:
 
 **Access your application:**
 
-- **API**: http://localhost:8000
-- **Swagger UI**: http://localhost:8000/docs
-- **ReDoc**: http://localhost:8000/redoc
-- **Health Check**: http://localhost:8000/health
+- **API**: http://localhost:3000
+- **Swagger UI**: http://localhost:3000/docs
+- **ReDoc**: http://localhost:3000/redoc
+- **Health Check**: http://localhost:3000/health
 
 ### Environment Examples
 
@@ -145,7 +129,7 @@ APP_ENV=production
 ```
 app/
 ├── routes/          # API Endpoints (ready for expansion)
-│   ├── auth_routes.py    # Authentication endpoints (placeholder)
+│   ├── servco_routes.py  # Main Servco endpoints (placeholder)
 │   ├── user_routes.py    # User management endpoints (placeholder)
 │   ├── session_routes.py # Session management endpoints (placeholder)
 │   └── chat_routes.py    # Chat endpoints (placeholder)
@@ -153,10 +137,9 @@ app/
 │   ├── config.py         # Environment configuration
 │   ├── logging.py        # Structured logging
 │   ├── limiter.py        # Rate limiting
-│   ├── middleware.py     # Request middleware
-│   └── langgraph/        # LangGraph AI agent integration
+│   └── middleware.py     # Request middleware
 ├── services/        # Business Logic Services
-│   └── llm.py           # LLM service integration
+│   └── llm.py           # LLM service integration (placeholder)
 ├── shared/          # Shared Utilities
 │   └── exceptions.py    # Custom exception classes
 └── utils/           # Utility Functions
@@ -170,7 +153,6 @@ app/
 2. **Core**: Configuration, logging, and middleware
 3. **Services**: Business logic with proper error handling
 4. **Shared**: Common utilities and custom exceptions
-5. **LangGraph**: AI agent workflows and LLM integration
 
 ## 🔧 Configuration
 
@@ -188,11 +170,9 @@ The system loads configuration files in this order (highest to lowest priority):
 ```bash
 # Core Configuration
 APP_ENV=development                    # Environment: development, production, staging, test
-OPENAI_API_KEY=your-api-key           # OpenAI API key for LLM
 
 # Optional Configuration
-LANGFUSE_PUBLIC_KEY=                  # Langfuse monitoring (optional)
-LANGFUSE_SECRET_KEY=                  # Langfuse monitoring (optional)
+OPENAI_API_KEY=your-api-key           # OpenAI API key for future LLM features
 DEBUG=false                           # Enable debug mode
 LOG_LEVEL=INFO                        # Logging level
 ALLOWED_ORIGINS=*                     # CORS allowed origins
@@ -225,7 +205,7 @@ ALLOWED_ORIGINS=*                     # CORS allowed origins
 docker build -t servco-app .
 
 # Run container
-docker run -p 8000:8000 --env-file .env servco-app
+docker run -p 3000:8000 --env-file .env servco-app
 ```
 
 ## 🔌 API Reference
@@ -242,7 +222,7 @@ docker run -p 8000:8000 --env-file .env servco-app
 
 The application includes placeholder routes ready for implementation:
 
-- `GET /api/v1/auth/*` - Authentication endpoints (ready to implement)
+- `GET /api/v1/servco/*` - Main Servco endpoints (ready to implement)
 - `GET /api/v1/users/*` - User management endpoints (ready to implement)
 - `GET /api/v1/sessions/*` - Session management endpoints (ready to implement)
 - `GET /api/v1/chat/*` - Chat endpoints (ready to implement)
@@ -259,16 +239,16 @@ The application includes placeholder routes ready for implementation:
 Example:
 
 ```python
-from fastapi import APIRouter
+from fastapi import APIRouter, Request
 from app.core.limiter import limiter
 from app.shared.exceptions import ValidationException
 
 router = APIRouter()
 
-@router.post("/example")
+@router.get("/status")
 @limiter.limit("10 per minute")
-async def example_endpoint():
-    return {"message": "Hello World"}
+async def get_status(request: Request):
+    return {"status": "operational", "service": "servco"}
 ```
 
 ### Running Tests
@@ -281,7 +261,7 @@ pytest
 pytest --cov=app
 
 # Run specific test file
-pytest tests/test_auth.py
+pytest tests/test_servco.py
 ```
 
 ### Code Quality
@@ -303,8 +283,8 @@ mypy app/
 1. **Environment Configuration:**
 
    - Set `APP_ENV=production`
-   - Configure production OpenAI API key
    - Set appropriate `ALLOWED_ORIGINS`
+   - Configure any required API keys
 
 2. **Security:**
 
@@ -314,9 +294,9 @@ mypy app/
    - Enable rate limiting
 
 3. **Monitoring:**
-   - Configure Langfuse for LLM monitoring
    - Set up log aggregation
    - Set up health check alerts
+   - Monitor application performance
 
 ### Environment-Specific Deployment
 
@@ -335,8 +315,8 @@ APP_ENV=production python run.py
 1. **Port Already in Use:**
 
    ```bash
-   # Find process using port 8000
-   lsof -i :8000
+   # Find process using port 3000
+   lsof -i :3000
 
    # Kill process
    kill -9 <PID>
@@ -372,8 +352,8 @@ tail -f logs/app.log
 ## 📚 Additional Resources
 
 - [FastAPI Documentation](https://fastapi.tiangolo.com/)
-- [LangGraph Documentation](https://langchain-ai.github.io/langgraph/)
-- [Langfuse Documentation](https://langfuse.com/docs)
+- [Pydantic Documentation](https://docs.pydantic.dev/)
+- [Uvicorn Documentation](https://www.uvicorn.org/)
 
 ## 🤝 Contributing
 
